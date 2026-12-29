@@ -1,17 +1,59 @@
 
 # StayScout — Hotel Rate Comparator
 
-A full-stack hotel rate comparison application built using **Next.js, React, TypeScript, Node.js, Express, and Temporal Workflows**.
+<p align="center">
+  <strong>Compare. Choose. Stay.</strong>
+  <br />
+  A full-stack hotel rate comparison application powered by Temporal Workflows.
+  <br /><br />
+  Built with Next.js · React · TypeScript · Node.js · Express · Temporal
+</p>
 
-StayScout allows users to search for hotels by city and travel dates. It fetches mock hotel offers from two independent suppliers concurrently, compares their prices, and identifies the cheapest available option.
+<p align="center">
+  <img src="screenshots/application.png" alt="StayScout Hotel Comparison Application" width="90%" />
+</p>
 
-The project demonstrates how Temporal workflows coordinate asynchronous tasks, handle supplier failures, retry failed activities, and manage reliable execution.
+## Overview
+
+StayScout compares hotel offers from multiple suppliers to identify the cheapest available option for a selected city and travel dates.
+
+Built using **Next.js, TypeScript, Express, and Temporal**, the application demonstrates parallel supplier execution, workflow orchestration, automatic retries, timeout handling, and graceful failure recovery.
+
+## Key Features
+
+- **Parallel Supplier Execution** — Fetch offers from two suppliers concurrently.
+- **Price Comparison** — Automatically identify the cheapest hotel.
+- **Fault Tolerance** — Continue when one supplier fails.
+- **Automatic Retries** — Retry failed activities using Temporal retry policies.
+- **Timeout Handling** — Handle slow supplier responses.
+- **Workflow Orchestration** — Coordinate execution through Temporal.
+- **Automated Testing** — Eight workflow test scenarios.
+
+## Application Screenshots
+
+### Hotel Search and Comparison
+
+![StayScout Application](screenshots/application.png)
+
+### Additional Application View
+
+![StayScout Application - Additional View](screenshots/application2.png)
+
+### Temporal Workflow Execution
+
+![Temporal Workflow Execution](screenshots/temporal-workflow.png)
+
+### Automated Test Results
+
+![All 8 Workflow Tests Passed](screenshots/tests-passes.png)
 
 ---
 
 ## Table of Contents
 
-- [Features](#features)
+- [Overview](#overview)
+- [Key Features](#key-features)
+- [Application Screenshots](#application-screenshots)
 - [Technology Stack](#technology-stack)
 - [Architecture](#architecture)
 - [How It Works](#how-it-works)
@@ -24,7 +66,7 @@ The project demonstrates how Temporal workflows coordinate asynchronous tasks, h
 - [Workflow Behaviour](#workflow-behaviour)
 - [Assignment Scenarios](#assignment-scenarios)
 - [Assumptions and Limitations](#assumptions-and-limitations)
-- [Interview Demonstration](#interview-demonstration)
+
 
 ---
 
