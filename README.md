@@ -77,5 +77,3 @@ The workflow tests cover A cheaper, B cheaper, equal-price tie, A failure/B succ
 - No database, authentication, guest count, room selection or real inventory is included because the assignment does not require them.
 - The app is intended for local demonstration, not production deployment.
 
-## Submission
-Push this repository to GitHub and grant read access to `kaushal@tripare.com`. Include the repository URL in the placement-cell submission. Be prepared to explain the API → workflow → worker → activities flow and demonstrate a supplier failure or timeout.
