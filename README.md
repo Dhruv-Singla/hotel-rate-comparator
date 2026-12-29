@@ -213,7 +213,7 @@ Docker is not required when using the Temporal CLI development server.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/hotel-rate-comparator.git
+git clone https://github.com/Dhruv-Singla/hotel-rate-comparator.git
 cd hotel-rate-comparator
 ```
 
